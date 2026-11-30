@@ -56,7 +56,7 @@ class Settings(BaseSettings):
     deployment_url: str = Field("", validation_alias="AMP_DEPLOYMENT_URL")
     session_secret: str = Field("", validation_alias="APP_SESSION_SECRET")
 
-    refresh_minutes: int = Field(20, validation_alias="SHELFMARK_REFRESH_MINUTES")
+    refresh_minutes: int = Field(1440, validation_alias="SHELFMARK_REFRESH_MINUTES")
 
     @property
     def database_url(self) -> str:

@@ -101,8 +101,10 @@ remembered and never imported, while every later entry is. A feed entry that has
 only a short summary gets its full article fetched and extracted; if that fails,
 the summary is kept.
 
-The server also refreshes every user's feeds in the background
-(`SHELFMARK_REFRESH_MINUTES`, default 20; 0 disables).
+The server also refreshes every user's feeds in the background every 24 hours
+by default, with the first run 24 hours after startup. Set
+`SHELFMARK_REFRESH_MINUTES` to override the interval (default 1440); 0 disables
+background refresh without disabling `POST /api/feeds/refresh`.
 
 ## Settings
 
